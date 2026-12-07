@@ -6,3 +6,7 @@ modules:
   - name: 'factory_test' # Factory test module, address 1
     mux_id: 0
     blk_id: 1
+  # Pinned to avoid DCF.5 violations due to chip fill conflict with its dummy COMP
+  - name: 'gf180_powerlab'
+    mux_id: 13
+    blk_id: 7
