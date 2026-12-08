@@ -10,3 +10,10 @@ modules:
   - name: 'gf180_powerlab'
     mux_id: 13
     blk_id: 7
+  - name: 'gatoware_prometheus_lite'
+    width: 3
+    height: 4
+    mux_id: 19
+    blk_id: 0
+    analog: {}
+    pg_vaa: false
