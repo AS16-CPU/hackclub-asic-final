@@ -10,6 +10,3 @@ modules:
   - name: 'gf180_powerlab'
     mux_id: 13
     blk_id: 7
-  - name: 'QKCPU'
-    mux_id: 16
-    blk_id: 0
