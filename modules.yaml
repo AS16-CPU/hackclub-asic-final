@@ -1,19 +1,17 @@
 modules:
-  # The following modules need to have specific mux addresses assigned
-  - name: 'chip_rom' # ROM module, address 0
+  - name: 'chip_rom'
     mux_id: 0
     blk_id: 0
-  - name: 'factory_test' # Factory test module, address 1
+  - name: 'factory_test'
     mux_id: 0
     blk_id: 1
-  # Pinned to avoid DCF.5 violations due to chip fill conflict with its dummy COMP
   - name: 'gf180_powerlab'
     mux_id: 13
     blk_id: 7
-  - name: 'gatoware_prometheus_lite'
+  - name: 'GOL'
     width: 3
-    height: 4
-    mux_id: 19
-    blk_id: 1
+    height: 2
+    mux_id: 10
+    blk_id: 0
     analog: {}
     pg_vaa: false
