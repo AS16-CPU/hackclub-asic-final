@@ -7,11 +7,6 @@ top_level_macro: 'tt_gf_wrapper'
 powered_netlists: true
 no_power_gating: false
 
-modules:
-  QKCPU:
-    x: 7
-    y: 1
-
 datasheet_config:
   theme_override_colour: tt.colours.THEME_SKY_BLUE
   link_override_colour: tt.colours.THEME_SKY_BLUE
