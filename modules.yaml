@@ -12,6 +12,6 @@ modules:
     width: 3
     height: 2
     mux_id: 10
-    blk_id: 0
+    blk_id: 7
     analog: {}
     pg_vaa: false
