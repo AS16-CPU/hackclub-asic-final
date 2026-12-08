@@ -13,7 +13,7 @@ modules:
   - name: 'gatoware_prometheus_lite'
     width: 3
     height: 4
-    mux_id: 14
+    mux_id: 19
     blk_id: 1
     analog: {}
     pg_vaa: false
