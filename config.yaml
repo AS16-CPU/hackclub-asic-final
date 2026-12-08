@@ -1,11 +1,16 @@
-id: 'ttgf26d'
-name: 'Tiny Tapeout GF 26d'
+id: 'hck1'
+name: 'Hack Club ASIC Run 1'
 pdk: 'gf180mcuD'
 end_date: '2026-12-07'
 project_dir: 'projects'
 top_level_macro: 'tt_gf_wrapper'
 powered_netlists: true
 no_power_gating: false
+
+modules:
+  QKCPU:
+    x: 7
+    y: 1
 
 datasheet_config:
   theme_override_colour: tt.colours.THEME_SKY_BLUE
